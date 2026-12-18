@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Arquitetura do projeto: o cliente chama o API Gateway, que aciona a Lambda de criação ou a de redirecionamento, e as duas usam o Amazon S3" src="./readme/banner.jpg" width="100%">
+  <img alt="Arquitetura do projeto: o cliente chama o API Gateway, que aciona a Lambda de criação ou a de redirecionamento, e as duas usam o Amazon S3" src="./readme/banner.png" width="100%">
 </p>
 
 ## 📌 Sobre
@@ -155,4 +155,4 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 
 ## 🙏 Créditos
 
-Esse é um projeto de estudo feito acompanhando as aulas do **Curso Gratuito de Java** (Java na Prática by AWS), da [**Rocketseat**](https://www.rocketseat.com.br/), com a Fernanda Kipper. A ideia e o código base são do material das aulas. A imagem do topo é o desenho da arquitetura mostrado na Aula 3.
+Esse é um projeto de estudo feito acompanhando as aulas do **Curso Gratuito de Java** (Java na Prática by AWS), da [**Rocketseat**](https://www.rocketseat.com.br/), com a Fernanda Kipper. A ideia e o código base são do material das aulas. A imagem do topo é um desenho da arquitetura do projeto, refeito a partir do diagrama mostrado nas aulas.
