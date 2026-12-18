@@ -1,0 +1,16 @@
+# Requisições de exemplo para a extensão REST Client do VS Code.
+# Troque o baseUrl pela "Invocar URL" do seu API Gateway.
+
+@baseUrl = https://SEU-ID.execute-api.us-east-1.amazonaws.com
+
+### Cria uma URL curta (expirationTime é um timestamp Unix em segundos; 1893456000 = 01/01/2030)
+POST {{baseUrl}}/create
+Content-Type: application/json
+
+{
+  "originalUrl": "https://www.rocketseat.com.br",
+  "expirationTime": "1893456000"
+}
+
+### Abre a URL curta (troque pelo "code" que voltou no cadastro)
+GET {{baseUrl}}/1d389a01
