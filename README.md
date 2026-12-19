@@ -52,6 +52,18 @@ Exemplo de cadastro e resposta:
 
 Depois, abrir `https://SEU-ID.execute-api.us-east-1.amazonaws.com/1d389a01` no navegador leva para a URL original.
 
+## 🛠️ Tecnologias
+
+- Java 17
+- [AWS Lambda](https://aws.amazon.com/pt/lambda/) (funções serverless)
+- [Amazon S3](https://aws.amazon.com/pt/s3/) (armazenamento dos links)
+- [Amazon API Gateway](https://aws.amazon.com/pt/api-gateway/) (rotas HTTP)
+- [AWS SDK for Java 2.x](https://aws.amazon.com/pt/sdk-for-java/)
+- [Jackson](https://github.com/FasterXML/jackson) (leitura e escrita de JSON)
+- [Lombok](https://projectlombok.org/)
+- Maven (com o Maven Shade para gerar o `.jar`)
+- IntelliJ IDEA, Insomnia e CloudWatch (desenvolvimento e testes)
+
 ## ▶️ Como executar
 
 O projeto roda na AWS, então precisa de uma conta (dá para usar o nível gratuito) e do **Java 17 ou mais novo** (JDK) com o **Maven** para gerar os `.jar`.
@@ -124,18 +136,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Atualizei o Lombok e o configurei como annotation processor** no `pom.xml`, para o projeto compilar também nos JDK mais novos (até o 25), e atualizei o Maven Shade.
 - **As mensagens de erro do S3 vão para o log da Lambda** no CloudWatch, em vez de aparecerem para quem chamou a API.
 - **Adicionei o `requests.http`** com as requisições de exemplo.
-
-## 🛠️ Tecnologias
-
-- Java 17
-- [AWS Lambda](https://aws.amazon.com/pt/lambda/) (funções serverless)
-- [Amazon S3](https://aws.amazon.com/pt/s3/) (armazenamento dos links)
-- [Amazon API Gateway](https://aws.amazon.com/pt/api-gateway/) (rotas HTTP)
-- [AWS SDK for Java 2.x](https://aws.amazon.com/pt/sdk-for-java/)
-- [Jackson](https://github.com/FasterXML/jackson) (leitura e escrita de JSON)
-- [Lombok](https://projectlombok.org/)
-- Maven (com o Maven Shade para gerar o `.jar`)
-- IntelliJ IDEA, Insomnia e CloudWatch (desenvolvimento e testes)
 
 ## 🧠 O que eu aprendi
 
